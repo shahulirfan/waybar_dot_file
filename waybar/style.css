@@ -1,0 +1,136 @@
+/* vim: set filetype=less : */
+
+@define-color primary #00B373;
+/* FFB020*/
+@define-color second #292929;
+@define-color amber #FFB020;
+/*E6EDF3 */
+
+
+* {
+  font-family: 'BlexMono Nerd Font', 'JetBrainsMono Nerd Font';
+  font-size: 12px;
+  min-height: 0;
+}
+
+/* --- Waybar Container --- */
+#waybar {
+
+  color: @amber;
+  margin: 0px;
+  font-weight: 700;
+  background-color: transparent;
+
+
+}
+
+/*
+ #waybar * * *  {
+   margin: 2px 3px;
+   padding: 1px 3px;
+
+ }
+
+ #waybar * * * *:hover {
+   background-color: @amber;
+   color: @second;
+   box-shadow: @second 0px 4px 2px -3px inset;
+
+ }*/
+
+
+
+#waybar .modules-left {
+  border: 2px
+    /**/
+    @primary solid;
+
+  border-right: none;
+  padding: 1px 5px;
+
+}
+
+#waybar .modules-center {
+  border: 2px
+    /**/
+    @primary solid;
+  border-left: none;
+  margin-right: 2px;
+
+  padding-right: 0px;
+}
+
+#waybar .modules-right {
+  border: 2px
+    /**/
+    @primary solid;
+  padding: 0 5px;
+}
+
+/*
+ #waybar .modules-right * {
+   padding: 1px 3px;
+
+ } */
+
+#waybar .modules-left :hover {
+  background-color: transparent;
+  color: @amber;
+}
+
+
+
+/* module style */
+/* global paddings */
+#temperature,
+#bluetooth,
+#battery,
+#memory,
+#network,
+#backlight,
+#pulseaudio,
+#clock,
+#disk,
+#cpu,
+#load,
+#custom-canva,
+#custom-quit,
+#custom-power,
+#custom-lock,
+#custom-reboot {
+  padding: 1px 7px;
+  margin: 2px 1px;
+}
+
+
+#temperature:hover,
+#bluetooth:hover,
+#battery:hover,
+#memory:hover,
+#network:hover,
+#backlight:hover,
+#pulseaudio:hover,
+#clock:hover,
+#disk:hover,
+#cpu:hover,
+#load:hover,
+#custom-canva:hover,
+#custom-quit:hover,
+#custom-power:hover,
+#custom-lock:hover,
+#custom-reboot:hover {
+  background-color: @amber;
+  color: @second;
+  box-shadow: @second 0px 4px 2px -3px inset;
+
+
+}
+
+#custom-canva {
+  padding-right: 9px;
+}
+
+#group-power {
+  padding: 0px 5px;
+
+}
